@@ -1,71 +1,65 @@
-# Contribuyendo a Comercify
+# Cómo Contribuir a Comercify
 
-¡Antes que nada, gracias por considerar contribuir a Comercify! Personas como tú son las que hacen que este proyecto sea un recurso valioso para la comunidad de e-commerce. Estamos emocionados de ver tus contribuciones.
+¡Gracias por querer contribuir a Comercify! Personas como tú hacen que este proyecto sea un recurso valioso para la comunidad de e-commerce. Estamos emocionados por tus aportes.
 
-## Cómo añadir tu función de utilidad
+## Pasos para añadir tu función utilitaria
 
-Hemos intentado hacer que contribuir con tus propias funciones de utilidad sea lo más sencillo posible. Aquí tienes una guía paso a paso para empezar:
+Hemos simplificado el proceso para que puedas añadir fácilmente tus propias funciones utilitarias. Aquí tienes una guía paso a paso para comenzar:
 
-### Paso 1: Haz un Fork del Repositorio
+### Paso 1: Haz un fork del repositorio
 
-Si eres nuevo en las contribuciones, primero necesitas **[[hacer un fork del repositorio](https://github.com/comercify-dev/comercify/fork)](https://github.com/comercify-dev/comercify/fork)**. Esto creará una copia del proyecto en tu propia cuenta de GitHub sobre la que podrás trabajar.
+Si es tu primera vez contribuyendo, necesitas **[hacer un fork del repositorio](https://github.com/comercify-dev/comercify/fork)**. Esto crea una copia del proyecto en tu cuenta de GitHub donde puedes trabajar.
 
-### Paso 2: Clona tu Fork
+### Paso 2: Clona tu fork
 
-Ahora, clona tu repositorio bifurcado en tu máquina local:
+Clona tu repositorio bifurcado a tu máquina local:
 
-```sh
+```bash
 git clone https://github.com/TU_USUARIO/comercify.git
 cd comercify
 ```
 
-### Paso 3: Crea una Nueva Rama
+### Paso 3: Crea una nueva rama
 
-Crea una nueva rama para tu contribución. Un buen nombre de rama es descriptivo de la función que estás añadiendo.
+Crea una rama nueva para tu contribución. Es recomendable que el nombre describa el cambio o la función que añades:
 
-```sh
-git checkout -b feat/add-my-new-function
+```bash
+git checkout -b feat/add-mi-nueva-funcion
 ```
 
-### Paso 4: Crea tu Módulo
+### Paso 4: Crea tu módulo
 
-Dentro del directorio `src`, crea una nueva carpeta con tu nombre de usuario de GitHub. Este será tu módulo personal donde podrás añadir tus funciones.
+Dentro del directorio `src`, crea una carpeta con tu nombre de usuario de GitHub. Este será tu módulo personal donde añadirás tus funciones:
 
-```sh
+```bash
 mkdir src/TU_USUARIO
 ```
 
-### Paso 5: Añade tu Función y Pruebas
+### Paso 5: Añade tus funciones, tipos y tests
 
-Dentro de tu nueva carpeta de módulo (`src/TU_USUARIO`), crea dos archivos:
+Dentro de tu módulo:
 
-1. `index.ts`: Aquí añadirás tu función de utilidad. ¡Asegúrate de exportarla!
-2. `index.test.ts`: Aquí añadirás las pruebas de tu función usando `vitest`.
+- Crea un archivo `index.ts` donde pondrás y exportarás tus funciones.
 
-**Ejemplo de `index.ts`:**
+- Añade un archivo `types.ts` con los tipos o interfaces que uses.
+
+- Crea un archivo `index.test.ts` con las pruebas unitarias usando `vitest`.
+
+Ejemplo mínimo de `index.ts`:
 
 ```typescript
-export const yourNewFunction = (name: string): string => {
-  return `Hello, ${name}!`;
+export const yourNewFunction = () => {
+  // Tu lógica aquí
 };
 ```
 
-**Ejemplo de `index.test.ts`:**
+### Paso 6: Añade la documentación de tu módulo
 
-```typescript
-import { describe, it, expect } from 'vitest';
-import { yourNewFunction } from './index';
+Crea un archivo `README.md` dentro de tu módulo (`src/TU_USUARIO/README.md`) para documentar tus funciones. Luego, añade un enlace a esta documentación en la sección **Documentación de módulos** del README principal.
 
-describe('yourNewFunction', () => {
-  it('should return a greeting', () => {
-    expect(yourNewFunction('World')).toBe('Hello, World!');
-  });
-});
-```
+### Paso 7: Exporta tu módulo en `package.json`
 
-### Paso 6: Exporta tu Módulo
-
-Abre el archivo `package.json` y añade tu nuevo módulo al campo `exports`. Esto hace que tu función esté disponible para cualquiera que use el paquete.
+Abre `package.json` y añade tu módulo al campo `exports`, para que otros puedan importarlo fácilmente:
 
 ```json
 "exports": {
@@ -74,31 +68,35 @@ Abre el archivo `package.json` y añade tu nuevo módulo al campo `exports`. Est
 },
 ```
 
-### Paso 7: Compila y Prueba tus Cambios
+### Paso 8: Compila y prueba tus cambios
 
-Asegúrate de que todo funcione correctamente ejecutando los comandos de build y test:
+Ejecuta los comandos para compilar el paquete y correr los tests:
 
-```sh
+```bash
 pnpm build
 pnpm test
 ```
 
-### Paso 8: Envía un Pull Request
+### Paso 9: Envía un Pull Request
 
-Cuando estés conforme con tus cambios, haz commit y súbelos a tu fork:
+Haz commit y push de tus cambios a tu fork, y abre un **pull request** hacia el repositorio principal:
 
-```sh
+```bash
 git add .
-git commit -m "feat: Add my new function"
-git push origin feat/add-my-new-function
+git commit -m "feat: Añade nueva función útil"
+git push origin feat/add-mi-nueva-funcion
 ```
 
-Finalmente, ve a tu fork en GitHub y **[[abre un pull request](https://github.com/comercify-dev/comercify/pulls)](https://github.com/comercify-dev/comercify/pulls)**. ¡Lo revisaremos lo antes posible!
+Finalmente, abre tu PR en GitHub y lo revisaremos lo antes posible.
+
+---
 
 ## Código de Conducta
 
-Para garantizar una comunidad acogedora e inclusiva, tenemos un **[[Código de Conducta](https://chatgpt.com/c/CODE_OF_CONDUCT.md)](./CODE_OF_CONDUCT.md)** que todos los colaboradores deben seguir.
+Para mantener una comunidad inclusiva y amable, todos los colaboradores deben seguir nuestro [Código de Conducta](./CODE_OF_CONDUCT.md).
+
+---
 
 ## Licencia
 
-Al contribuir, aceptas que tus aportes estarán licenciados bajo la **[[Licencia MIT](https://chatgpt.com/c/LICENSE)](./LICENSE)** que cubre este proyecto.
+Al contribuir, aceptas que tu código será licenciado bajo la [Licencia MIT](./LICENSE) que rige el proyecto.
