@@ -1,10 +1,3 @@
----
-name: New Contribution
-about: Propose a new utility function or improvement
-title: 'feat: [Your Function Name] - Brief description'
-assignees: 'N4N1T0'
----
-
 ## 🚀 Thank you for your contribution
 
 We're excited to see what you've built. To help us review your contribution, please fill out the following information.
