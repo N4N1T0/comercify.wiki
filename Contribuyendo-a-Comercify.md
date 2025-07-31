@@ -1,7 +1,3 @@
-Aquí tienes la traducción al español:
-
----
-
 # Contribuyendo a Comercify
 
 ¡Antes que nada, gracias por considerar contribuir a Comercify! Personas como tú son las que hacen que este proyecto sea un recurso valioso para la comunidad de e-commerce. Estamos emocionados de ver tus contribuciones.
@@ -106,7 +102,3 @@ Para garantizar una comunidad acogedora e inclusiva, tenemos un **[[Código de C
 ## Licencia
 
 Al contribuir, aceptas que tus aportes estarán licenciados bajo la **[[Licencia MIT](https://chatgpt.com/c/LICENSE)](./LICENSE)** que cubre este proyecto.
-
----
-
-Si quieres, puedo adaptarlo a un **tono más amigable y cercano para devs** para que sea más atractivo para colaboradores open source. ¿Quieres que lo haga?
